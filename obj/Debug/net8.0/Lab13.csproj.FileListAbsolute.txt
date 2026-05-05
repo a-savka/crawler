@@ -12,3 +12,4 @@
 /home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.pdb
 /home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.genruntimeconfig.cache
 /home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/ref/Lab13.dll
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.sourcelink.json

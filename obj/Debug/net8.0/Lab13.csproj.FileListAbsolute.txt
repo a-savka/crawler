@@ -1,0 +1,14 @@
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/bin/Debug/net8.0/Lab13
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/bin/Debug/net8.0/Lab13.deps.json
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/bin/Debug/net8.0/Lab13.runtimeconfig.json
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/bin/Debug/net8.0/Lab13.dll
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/bin/Debug/net8.0/Lab13.pdb
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.GeneratedMSBuildEditorConfig.editorconfig
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.AssemblyInfoInputs.cache
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.AssemblyInfo.cs
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.csproj.CoreCompileInputs.cache
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.dll
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/refint/Lab13.dll
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.pdb
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/Lab13.genruntimeconfig.cache
+/home/andy/Documents/learn/s6/MPOD/lab-1/Lab13/obj/Debug/net8.0/ref/Lab13.dll
